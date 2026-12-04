@@ -49,87 +49,11 @@ public class sis
 	private static void changeGradeorSchedule() 
 		{
 		// fyi I started working on the class ChangeGradeOrSchedule and probably will delete all this code or move the code over to here ~ Favian
-		Scanner userIntInput = new Scanner(System.in);
-		Scanner userStringInput = new Scanner(System.in);
-		boolean isChanging = true;
-		while (isChanging)
-			{
-			System.out.println("What do you want to change?");
-			System.out.println("1) Student grade");
-			System.out.println("2) Student schedule");
-			int change = userIntInput.nextInt();
-			if(change == 1)
-				{
-					System.out.println("Which students grade would you like to change?");
-					System.out.print("(1) Lisa Jenkins" +
-						            "(2) Paul Rodriguez" +
-						            "(3) Liz Smith" +
-						            "(4) Becky Collins" +
-						            "(5) Mark Adams" +
-						            "(6) Racquel Lincoln" +
-						            "(7) J.J. Kendricks" +
-						            "(8) Jared Paulson" +
-						            "(9) Kelly Nguyen" +
-						            "(10) Bobby Lang" +
-						            "(11) Jennifer Martin" +
-						            "(12) Lissa Martinez" +
-						            "(13) Andy Cooper" +
-						            "(14) Rita Morovsky" +
-						            "(15) Kia Harner" +
-						            "(16) Jack Foster" +
-						            "(17) Rob Harrington" +
-						            "(18) Bella DuBois" +
-						            "(19) Gabe Wright" +
-						            "(20) Tom Kavanaugh" +
-						            "(21) Terri Casey" +
-						            "(22) Luke LaGrange" +
-						            "(23) Kari Henderson" +
-						            "(24) Henry Li");
-					int studentGrade = userIntInput.nextInt();
-					if(studentGrade == 1)
-						{
-							
-						}
-				}
-			else if(change == 2)
-				{
-					System.out.println("Which students grade would you like to change?");
-					System.out.print("1) Lisa Jenkins" +
-						            "2) Paul Rodriguez" +
-						            "3) Liz Smith" +
-						            "4) Becky Collins" +
-						            "5) Mark Adams" +
-						            "6) Racquel Lincoln" +
-						            "7) J.J. Kendricks" +
-						            "8) Jared Paulson" +
-						            "9) Kelly Nguyen" +
-						            "10) Bobby Lang" +
-						            "11) Jennifer Martin" +
-						            "12) Lissa Martinez" +
-						            "13) Andy Cooper" +
-						            "14) Rita Morovsky" +
-						            "15) Kia Harner" +
-						            "16) Jack Foster" +
-						            "17) Rob Harrington" +
-						            "18) Bella DuBois" +
-						            "19) Gabe Wright" +
-						            "20) Tom Kavanaugh" +
-						            "21) Terri Casey" +
-						            "22) Luke LaGrange" +
-						            "23) Kari Henderson" +
-						            "24) Henry Li");
-					int studentSchedule = userIntInput.nextInt();
-					if(studentSchedule == 1)
-						{
-							
-						}
-				}
-			else
-				{
-					System.out.println("Invalid");
-					isChanging = true;
-				}
-			}
+		
+		System.out.println("What do you want to change?");
+		System.out.println("1) Student grade");
+		System.out.println("2) Student schedule");
+		
 		}
 	private static void addOrDelete() 
 		{
