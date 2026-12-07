@@ -43,7 +43,7 @@ public class sis
 		System.out.println("1)Sort by last name");
 		System.out.println("2)Sort by GPA");
 		System.out.println("3)Sort by period ");
-
+		sortStudent.sortStudent();
 		}
 
 	private static void changeGradeorSchedule() 
