@@ -4,6 +4,7 @@ public class GPACalculator {
 
     public static double getGradePoints(String grade) {
         switch (grade.toUpperCase()) {
+        	case "A+": return 4.3;
             case "A":  return 4.0;
             case "A-": return 3.7;
             case "B+": return 3.3;
@@ -14,6 +15,7 @@ public class GPACalculator {
             case "C-": return 1.7;
             case "D+": return 1.3;
             case "D":  return 1.0;
+            case "D-": return 0.7;
             default:   return 0.0; // Handles "F" or anything else
         }
     }

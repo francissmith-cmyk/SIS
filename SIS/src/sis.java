@@ -70,9 +70,21 @@ public class sis
 		
 		}
 	private static void addOrDelete() 
-		{
+	{
+		Scanner userIntInput = new Scanner(System.in);
 		System.out.println("What do you need to do?");
 		System.out.println("1) Add student");
 		System.out.println("2) Delete student");
+		int decision = userIntInput.nextInt();
+		if (decision == 1) 
+		{
+			AddorDelete.addStudent();
+			mainMenu1();
+		} 
+		else 
+		{
+			AddorDelete.deleteStudent();
+			mainMenu1();
 		}
+	}
 }
