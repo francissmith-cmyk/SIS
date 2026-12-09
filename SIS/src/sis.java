@@ -4,11 +4,8 @@ public class sis
 	public static void main(String[] args) 
 
 	{
-		System.out.println("Test GPA: " + GPACalculator.calculateGPA("A", "B+", "A-"));
 		mainMenu1();
-	
 	}
-
 	private static void mainMenu1() {
 		Scanner userIntInput = new Scanner (System.in);
 		System.out.println("What would you like to do?");
@@ -37,6 +34,10 @@ public class sis
 	}
 	private static void sortStudents() 
 		{
+		System.out.println("How would you like to sort the students?");
+		System.out.println("1)Sort by last name");
+		System.out.println("2)Sort by GPA");
+		System.out.println("3)Sort by period ");
 		sortStudents.sortStudent();
 		}
 
